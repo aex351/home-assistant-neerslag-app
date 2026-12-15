@@ -4,26 +4,26 @@
             "already_configured": "Het apparaat is al geconfigureerd"
         },
         "error": {
-            "cannot_connect": "Failed to connect",
-            "invalid_auth": "Invalid authentication",
-            "unknown": "Unexpected error"
+            "cannot_connect": "Kan geen verbinding maken",
+            "invalid_auth": "Ongeldige authenticatie",
+            "unknown": "Onverwachte fout"
         },
         "step": {
             "user": {
                 "data": {
                     "NeerslagSensorUseHAforLocation": "Gebruik de locatie instellingen (latitude/longitude) van Home Assistant (deze optie overschrijft de andere locatie instellingen)",
                     "buienalarm": "Activeer Buienalarm",
-                    "buienalarmLatitude": "Latitude",
-                    "buienalarmLongitude": "Longitude",
+                    "buienalarmLatitude": "Breedtegraad",
+                    "buienalarmLongitude": "Lengtegraad",
                     "buienradar": "Activeer Buienradar",
-                    "buienradarLatitude": "Latitude",
-                    "buienradarLongitude": "Longitude",
+                    "buienradarLatitude": "Breedtegraad",
+                    "buienradarLongitude": "Lengtegraad",
                     "host": "Host",
-                    "password": "Password",
-                    "username": "Username"
+                    "password": "Wachtwoord",
+                    "username": "Gebruikersnaam"
                 },
                 "description": "Het kan een paar minuten duren voordat de sensors geactiveerd zijn.",
-                "title": "Neerslag App set-up"
+                "title": "Neerslag App instellen"
             }
         }
     },
@@ -33,14 +33,14 @@
                 "data": {
                     "NeerslagSensorUseHAforLocation": "Gebruik de locatie instellingen (latitude/longitude) van Home Assistant (deze optie overschrijft de andere locatie instellingen)",
                     "buienalarm": "Activeer Buienalarm",
-                    "buienalarmLatitude": "Latitude",
-                    "buienalarmLongitude": "Longitude",
+                    "buienalarmLatitude": "Breedtegraad",
+                    "buienalarmLongitude": "Lengtegraad",
                     "buienradar": "Activeer Buienradar",
-                    "buienradarLatitude": "Latitude",
-                    "buienradarLongitude": "Longitude",
+                    "buienradarLatitude": "Breedtegraad",
+                    "buienradarLongitude": "Lengtegraad",
                     "host": "Host",
-                    "password": "Password",
-                    "username": "Username"
+                    "password": "Wachtwoord",
+                    "username": "Gebruikersnaam"
                 },
                 "description": "Het kan een paar minuten duren voordat de veranderingen verwerkt zijn.",
                 "title": "Neerslag App opties"
